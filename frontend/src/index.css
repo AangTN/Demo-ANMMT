@@ -1,0 +1,33 @@
+:root {
+  --ink: #2a2019;
+  --muted: #6c5c4f;
+  --panel: #fffdf9;
+  --line: #e8dccd;
+  --price: #8f2f00;
+  --chip-bg: #2f6c5b;
+  --chip-text: #eefcf7;
+  --body-font: 'Manrope', sans-serif;
+  --heading-font: 'Fraunces', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 16px/1.5 var(--body-font);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 211, 159, 0.4), transparent 36%),
+    radial-gradient(circle at 92% 92%, rgba(173, 219, 196, 0.35), transparent 30%),
+    linear-gradient(180deg, #fff9f2 0%, #fffdf9 58%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+p {
+  margin: 0;
+}

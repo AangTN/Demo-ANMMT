@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Cà Phê Đen",
+    "price": 15000,
+    "description": "Cà phê rang mộc nguyên chất, hương thơm dịu nhẹ, hậu vị chua thanh tinh tế, rất phù hợp cho các phương pháp pha như pour-over.",
+    "image": "1.png"
+  },
+  {
+    "id": 2,
+    "name": "Cà Phê Sữa",
+    "price": 15000,
+    "description": "Hương vị đậm đà, thể chất dày, điểm nhấn cacao rõ rệt, lý tưởng để pha cà phê sữa đá đúng gu Việt.",
+    "image": "2.png"
+  },
+  {
+    "id": 3,
+    "name": "Nước Cam",
+    "price": 20000,
+    "description": "Nước cam tươi mát, vị chua ngọt cân bằng, giàu vitamin C, giúp giải khát và bổ sung năng lượng tức thì.",
+    "image": "3.png"
+  }
+]
